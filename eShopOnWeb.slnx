@@ -25,6 +25,7 @@
     <Project Path="tests/PublicApiIntegrationTests/PublicApiIntegrationTests.csproj" />
     <Project Path="tests/UnitTests/UnitTests.csproj" />
       <Project Path="tests/EndToEndTests/EndToEndTests.csproj" />
+    <Project Path="tests/UtopiaTests/UtopiaTests.csproj" />
   </Folder>
   <Project Path="docker-compose.dcproj">
     <Build />
